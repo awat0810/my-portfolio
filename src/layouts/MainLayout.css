@@ -1,0 +1,8 @@
+/* src/layouts/MainLayout.css */
+
+.layout {
+  display: flex;
+  flex-direction: column;
+}
+
+/* you can expand later */

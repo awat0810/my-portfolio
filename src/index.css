@@ -1,0 +1,18 @@
+/* src/index.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f0f1a;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* smooth scroll */
+html {
+  scroll-behavior: smooth;
+}

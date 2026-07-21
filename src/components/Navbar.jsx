@@ -1,279 +1,99 @@
 import { useState } from "react";
-import { NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import "./Navbar.css";
 
-
-function Navbar() {
-
+const Navbar = () => {
+  const [active, setActive] = useState("home");
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [langOpen, setLangOpen] = useState(false);
 
   const { t, i18n } = useTranslation();
 
-
-  const [menuOpen, setMenuOpen] = useState(false);
-
-
-  const [languageOpen, setLanguageOpen] = useState(false);
-
-
-
-
-
-  const changeLanguage = (lang)=>{
-
-
+  const changeLanguage = (lang) => {
     i18n.changeLanguage(lang);
-
-
-    setLanguageOpen(false);
-
-
+    setLangOpen(false);
     setMenuOpen(false);
-
-
   };
 
-
-
-
-
+  const handleClick = (section) => {
+    setActive(section);
+    setMenuOpen(false);
+  };
 
   return (
-
-
     <nav className="navbar">
+      <div className="nav-container">
 
+        {/* Logo */}
+        <a href="#home" className="logo">AWAT</a>
 
-      <div className="navbar-container">
-
-
-
-
-
-
-        {/* LOGO */}
-
-
-        <NavLink 
-  to="/"
-  className="logo"
->
-
-  <img 
-    src="/images/logo.png" 
-    alt="Awat Logo"
-  />
-
-</NavLink>
-
-
-
-
-
-
-
-
-
-        {/* MOBILE BUTTON */}
-
-
-        <button
-
-          className="menu-btn"
-
-          onClick={()=>setMenuOpen(!menuOpen)}
-
+        {/* Hamburger */}
+        <div
+          className={`hamburger ${menuOpen ? "open" : ""}`}
+          onClick={() => setMenuOpen(!menuOpen)}
         >
-
-          ☰
-
-        </button>
-
-
-
-
-
-
-
-
-
-        {/* LINKS */}
-
-
-
-        <div 
-
-          className={`nav-links ${menuOpen ? "active":""}`}
-
-        >
-
-
-
-          <NavLink 
-            to="/"
-            onClick={()=>setMenuOpen(false)}
-          >
-
-            {t("navbar.home")}
-
-          </NavLink>
-
-
-
-
-
-          <NavLink 
-            to="/about"
-            onClick={()=>setMenuOpen(false)}
-          >
-
-            {t("navbar.about")}
-
-          </NavLink>
-
-
-
-
-
-          <NavLink 
-            to="/skills"
-            onClick={()=>setMenuOpen(false)}
-          >
-
-            {t("navbar.skills")}
-
-          </NavLink>
-
-
-
-
-
-          <NavLink 
-            to="/projects"
-            onClick={()=>setMenuOpen(false)}
-          >
-
-            {t("navbar.projects")}
-
-          </NavLink>
-
-
-
-
-
-          <NavLink 
-            to="/contact"
-            onClick={()=>setMenuOpen(false)}
-          >
-
-            {t("navbar.contact")}
-
-          </NavLink>
-
-
-
-
-
-
-
-
-          {/* LANGUAGE */}
-
-
-
-          <div className="language">
-
-
-            <button
-
-              className="language-btn"
-
-              onClick={()=>
-                setLanguageOpen(!languageOpen)
-              }
-
-            >
-
-              {t("navbar.language")}
-
-            </button>
-
-
-
-
-
-            {
-
-              languageOpen && (
-
-
-                <div className="language-menu">
-
-
-                  <button
-                    onClick={()=>changeLanguage("en")}
-                  >
-
-                    English
-
-                  </button>
-
-
-
-                  <button
-                    onClick={()=>changeLanguage("ku")}
-                  >
-
-                    کوردی
-
-                  </button>
-
-
-
-
-                  <button
-                    onClick={()=>changeLanguage("ar")}
-                  >
-
-                    العربية
-
-                  </button>
-
-
-
-                </div>
-
-
-              )
-
-            }
-
-
-
-          </div>
-
-
-
-
-
-
+          <span></span>
+          <span></span>
+          <span></span>
         </div>
 
+        {/* Links */}
+        <div className={`nav-links ${menuOpen ? "active" : ""}`}>
 
+          <a href="#home"
+             className={active === "home" ? "active" : ""}
+             onClick={() => handleClick("home")}
+          >
+            {t("navbar.home")}
+          </a>
 
+          <a href="#about"
+             className={active === "about" ? "active" : ""}
+             onClick={() => handleClick("about")}
+          >
+            {t("navbar.about")}
+          </a>
 
+          <a href="#skills"
+             className={active === "skills" ? "active" : ""}
+             onClick={() => handleClick("skills")}
+          >
+            {t("navbar.skills")}
+          </a>
 
+          <a href="#projects"
+             className={active === "projects" ? "active" : ""}
+             onClick={() => handleClick("projects")}
+          >
+            {t("navbar.projects")}
+          </a>
 
+          <a href="#contact"
+             className={active === "contact" ? "active" : ""}
+             onClick={() => handleClick("contact")}
+          >
+            {t("navbar.contact")}
+          </a>
+
+          {/* 🌍 Language Dropdown */}
+          <div className="lang">
+            <button onClick={() => setLangOpen(!langOpen)}>
+              🌐
+            </button>
+
+            {langOpen && (
+              <div className="lang-dropdown">
+                <button onClick={() => changeLanguage("en")}>EN</button>
+                <button onClick={() => changeLanguage("ku")}>KR</button>
+                <button onClick={() => changeLanguage("ar")}>AR</button>
+              </div>
+            )}
+          </div>
+
+        </div>
       </div>
-
-
     </nav>
-
-
   );
-
-
-}
-
+};
 
 export default Navbar;

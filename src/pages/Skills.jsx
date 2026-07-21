@@ -22,7 +22,7 @@ function Skills(){
   return (
 
 
-    <section className="skills-page">
+    <section id="skills" className="skills-page">
 
 
       <div className="skills-container">

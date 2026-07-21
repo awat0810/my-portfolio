@@ -13,7 +13,7 @@ function Home(){
 
   return (
 
-    <section className="home">
+    <section id="home" className="home">
 
 
       <div className="home-container">
@@ -80,42 +80,23 @@ function Home(){
 
 
 
-          <div className="hero-buttons">
+         <div className="hero-buttons">
 
+  <a 
+    href="#contact"
+    className="primary-btn"
+  >
+    {t("hero.hire")}
+  </a>
 
+  <a 
+    href="#projects"
+    className="secondary-btn"
+  >
+    {t("hero.projects")}
+  </a>
 
-            <Link 
-
-              to="/contact"
-
-              className="primary-btn"
-
-            >
-
-              {t("hero.hire")}
-
-            </Link>
-
-
-
-
-
-
-            <Link 
-
-              to="/projects"
-
-              className="secondary-btn"
-
-            >
-
-              {t("hero.projects")}
-
-            </Link>
-
-
-
-          </div>
+</div>
 
 
 
@@ -177,7 +158,7 @@ function Home(){
 
             <img
 
-              src="/images/profile.png"
+              src="public/images/logo.png"
 
               alt="Awat Profile"
 

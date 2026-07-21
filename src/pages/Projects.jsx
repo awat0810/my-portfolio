@@ -106,7 +106,7 @@ function Projects() {
 
   return (
 
-    <section className="projects-page">
+    <section id="projects" className="projects-page">
 
 
       <div className="projects-container">

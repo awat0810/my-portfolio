@@ -17,15 +17,18 @@ const resources = {
       },
       hero: {
         title: "Hi, I'm Awat Hamed",
-        subtitle: "Web Develper and backend Developer",
-        description: "I build modern, responsive and user-friendly web applications using React, Laravel and modern technologies.",
+        subtitle: "Web Developer & Backend Developer",
+        description:
+          "I build modern, responsive and user-friendly web applications using React, Laravel and modern technologies.",
         hire: "Hire Me",
         projects: "View Projects"
       },
       about: {
         title: "About Me",
-        text: "I am an Information Systems Engineering graduate passionate about frontend development, backend systems and data engineering. I enjoy creating clean, scalable and user-focused applications.",
-        education: "BSc Information Systems Engineering - Erbil Polytechnic University",
+        text:
+          "I am an Information Systems Engineering graduate passionate about frontend development, backend systems and data engineering. I enjoy creating clean, scalable and user-focused applications.",
+        education:
+          "BSc Information Systems Engineering - Erbil Polytechnic University",
         location: "Erbil, Kurdistan Region, Iraq"
       },
       experience: {
@@ -55,21 +58,11 @@ const resources = {
           },
           {
             title: "Backend",
-            items: [
-              "PHP",
-              "Laravel",
-              "REST API",
-              "MVC Architecture"
-            ]
+            items: ["PHP", "Laravel", "REST API", "MVC Architecture"]
           },
           {
             title: "Database",
-            items: [
-              "MySQL",
-              "MariaDB",
-              "SQL",
-              "Database Design"
-            ]
+            items: ["MySQL", "MariaDB", "SQL", "Database Design"]
           },
           {
             title: "Data Engineering",
@@ -83,12 +76,7 @@ const resources = {
           },
           {
             title: "Tools",
-            items: [
-              "Git",
-              "GitHub",
-              "VS Code",
-              "Postman"
-            ]
+            items: ["Git", "GitHub", "VS Code", "Postman"]
           }
         ]
       },
@@ -102,25 +90,38 @@ const resources = {
         ]
       },
       projects: {
-        title: "My Projects",
-        list: [
-          {
-            name: "Hospital Management Dashboard",
-            desc: "A responsive hospital dashboard interface built with React for managing different user roles and medical workflows."
-          },
-          {
-            name: "Rasul Medical System",
-            desc: "A medical management system built with Laravel and MySQL for handling patients, doctors and hospital operations."
-          },
-          {
-            name: "University Information Website",
-            desc: "A Laravel-based website providing university information and structured content management."
-          }
-        ]
-      },
+  title: "My Projects",
+  subtitle: "Building modern applications using clean code, modern technologies and user-focused design.",
+  github: "GitHub",
+  demo: "Live Demo",
+  list: [
+    {
+      name: "Hospital Management Dashboard",
+      desc: "A responsive hospital dashboard interface built with React for managing different user roles and medical workflows.",
+      technologies: ["React", "CSS", "API"],
+      github: "https://github.com/awat0810/hospitalp-management",
+      demo: "#"
+    },
+    {
+      name: "Rasul Medical System",
+      desc: "A medical management system built with Laravel and MySQL for handling patients, doctors and hospital operations.",
+      technologies: ["PHP", "MySQL"],
+      github: "",
+      demo: "#"
+    },
+    {
+      name: "University Information Website",
+      desc: "A Laravel-based website providing university information and structured content management.",
+      technologies: ["Laravel", "MySQL"],
+      github: "https://github.com/awat0810/university-information-platform",
+      demo: "#"
+    }
+  ]
+},
       contact: {
         title: "Contact Me",
-        description: "I am open to frontend development, backend projects and data engineering opportunities.",
+        description:
+          "I am open to frontend development, backend projects and data engineering opportunities.",
         emailTitle: "Email",
         name: "Your Name",
         email: "Email Address",
@@ -128,7 +129,8 @@ const resources = {
         send: "Send Message"
       },
       footer: {
-        description: "Frontend Developer creating modern, responsive and user-friendly web applications.",
+        description:
+          "Frontend Developer creating modern, responsive and user-friendly web applications.",
         links: "Quick Links",
         social: "Follow Me",
         rights: "All rights reserved."
@@ -137,7 +139,7 @@ const resources = {
   },
 
   /* =========================
-        KURDISH (SORANI) - Native Dev Tone
+        KURDISH
   ========================== */
   ku: {
     translation: {
@@ -153,24 +155,25 @@ const resources = {
         title: "سڵاو، من ئاوات حەمید",
         subtitle: "گەشەپێدەری وێبسایت و سیستەم",
         description: "دروستکردنی",
-        hire: "دامزرێنە",
+        hire: "سیڤی",
         projects: "بینینی پڕۆژەکان"
       },
       about: {
         title: "دەربارەی من",
-        text: "دەرچووی ئەندازیاریی سیستەمەکانی زانیاریم. حەز و خولیایەکی قووڵم بۆ گەشەپێدانی فڕۆنتێند، سیستەمەکانی باکێند و ئەندازیاریی داتا هەیە. هەمیشە هەوڵ دەدەم کۆدی خاوێن، سیستەمی قەبارەگەورە (Scalable) و پڕۆژەی سەرنجڕاکێش بۆ بەکارهێنەر بنیاد بنێم.",
-        education: "بەکالۆریۆس لە ئەندازیاریی سیستەمەکانی زانیاری - زانکۆی پۆلیتەکنیکی هەولێر",
+        text:
+          "سڵاو من ئەندازیارم لە سیستەمی زانیاری کە خولیایەکی زۆرم بۆ پەرەپێدانی سیستەم و وێبسایت هەیە کە دەتوانن ئاسانکاری بۆ ژیانی ڕۆژانەی خەڵکانیتر بکەن",
+        education:
+          "بەکالۆریۆس لە ئەندازیاریی سیستەمی زانیاری - زانکۆی پۆلیتەکنیکی هەولێر",
         location: "هەولێر، هەرێمی کوردستان، عێراق"
       },
       experience: {
         title: "ئەزموونی کارکردن",
         items: [
-          "گەشەپێدانی فڕۆنتێند بە React.js و جاڤااسکریپتی مۆدێرن",
+          "گەشەپێدانی فڕۆنتێند بە React.js و JavaScript",
           "گەشەپێدانی باکێند بە PHP و Laravel",
-          "بنیاتنانی بنکەدراوە بە MySQL",
-          "کارکردن لەگەڵ REST APIs و بەستنەوەی ڕووکار بە باکێندەوە",
-          "بەکارهێنانی Git و GitHub بۆ بەڕێوەبردنی کۆد و وەشاندن",
-          "بنەماکانی ئەندازیاریی داتا و پرۆسەکانی ETL"
+          "بنیاتنانی داتابەیس بە MySQL",
+          "کارکردن لەگەڵ REST APIs",
+          "بەکارهێنانی Git و GitHub"
         ]
       },
       skills: {
@@ -183,46 +186,20 @@ const resources = {
               "JavaScript",
               "HTML5",
               "CSS3",
-              "Bootstrap",
-              "دیزاینی وەڵامدەرەوە (Responsive Design)"
+              "Bootstrap"
             ]
           },
           {
             title: "باکێند",
-            items: [
-              "PHP",
-              "Laravel",
-              "REST API",
-              "ستراکچەری MVC"
-            ]
+            items: ["PHP", "Laravel", "REST API", "MVC"]
           },
           {
-            title: "بنکەدراوە",
-            items: [
-              "MySQL",
-              "MariaDB",
-              "SQL",
-              "دیزاینی بنکەدراوە"
-            ]
-          },
-          {
-            title: "ئەندازیاریی داتا",
-            items: [
-              "Python",
-              "SQL",
-              "ETL",
-              "پاککردنەوەی داتا",
-              "شیکارکردنی داتا"
-            ]
+            title: "داتابەیس",
+            items: ["MySQL", "MariaDB", "SQL"]
           },
           {
             title: "ئامرازەکان",
-            items: [
-              "Git",
-              "GitHub",
-              "VS Code",
-              "Postman"
-            ]
+            items: ["Git", "GitHub", "VS Code", "Postman"]
           }
         ]
       },
@@ -230,48 +207,59 @@ const resources = {
         title: "خزمەتگوزارییەکان",
         list: [
           "گەشەپێدانی فڕۆنتێند",
-          "دیزاینی وێبسایتی وەڵامدەرەوە",
-          "جێبەجێکردنی دیزاینی UI/UX",
-          "بەستنەوە و تێکەڵکردنی باکێند API"
+          "دیزاینی وێبسایت",
+          "بەستنەوەی API"
         ]
       },
       projects: {
-        title: "پڕۆژەکانم",
-        list: [
-          {
-            name: "داشبۆردی بەڕێوەبردنی نەخۆشخانە",
-            desc: "ڕووکارێکی وەڵامدەرەوەی داشبۆردی نەخۆشخانە کە بە React دروستکراوە بۆ بەڕێوەبردنی دەسەڵاتەکان و کارە پزیشکییەکان."
-          },
-          {
-            name: "سیستەمی پزیشکیی ڕەسوڵ (Rasul)",
-            desc: "سیستەمێکی بەڕێوەبردنی پزیشکی کە بە Laravel و MySQL پەرەی پێدراوە بۆ ڕایی کردنی کاروباری نەخۆش، پزیشک و کارەکانی نەخۆشخانە."
-          },
-          {
-            name: "ماڵپەڕی زانیاریی زانکۆ",
-            desc: "ماڵپەڕێک لەسەر بنەمای لاراڤێڵ بۆ پێشکەشکردنی زانیارییەکانی زانکۆ و بەڕێوەبردنی ناوەڕۆک بە شێوازێکی ڕێکخراو."
-          }
-        ]
-      },
+  title: "پڕۆژەکانم",
+  subtitle: "دروستکردنی ئەپلیکەیشنی مۆدێرن بە کۆدی پاک و تەکنەلۆژی نوێ و دیزاینی بەکارهێنەر-سەنتەر.",
+  github: "گیتهاب",
+  demo: "بینینی پڕۆژە",
+  list: [
+    {
+      name: "داشبۆردی نەخۆشخانە",
+      desc: "ڕووکارێکی بەڕێوەبردنی نەخۆشخانەیە کە بە React دروستکراوە بۆ بەڕێوەبردنی بەکارهێنەران و کارە پزیشکییەکان.",
+      technologies: ["React", "CSS", "API"],
+      github: "https://github.com/awat0810/hospitalp-management",
+      demo: "#"
+    },
+    {
+      name: "سیستەمی پزیشکی ڕەسوڵ",
+      desc: "سیستەمێکی بەڕێوەبردنی پزیشکی دروستکراو بە Laravel و MySQL بۆ بەڕێوەبردنی نەخۆش و پزیشکەکان.",
+      technologies: [ "PHP", "MySQL"],
+      github: "",
+      demo: "#"
+    },
+    {
+      name: "ماڵپەڕی زانیاری زانکۆکان",
+      desc: "ماڵپەڕێک بە Laravel دروستکراوە کە زانیاری لەسەر زانکۆکان پێشکەش دەکات.",
+      technologies: ["Laravel", "MySQL"],
+      github: "https://github.com/awat0810/university-information-platform",
+      demo: "#"
+    }
+  ]
+},
       contact: {
-        title: "پەیوەندیم پێوە بکە",
-        description: "ئامادەم بۆ قبوڵکردنی هەلی کاری نوێ لە بوارەکانی گەشەپێدانی فڕۆنتێند، باکێند و ئەندازیاریی داتادا.",
-        emailTitle: "پۆستی ئەلیکترۆنی",
-        name: "ناوی تۆ",
-        email: "ناونیشانی ئیمەیڵ",
-        message: "نامەکەت",
-        send: "ناردنی نامە"
+        title: "پەیوەندی",
+        description: "ئامادەم بۆ هەر دەرفەتێک",
+        emailTitle: "ئیمەیڵ",
+        name: "ناو",
+        email: "ئیمەیڵ",
+        message: "پەیام",
+        send: "ناردن"
       },
       footer: {
-        description: "گەشەپێدەری فڕۆنتێند کە ئەپلیکەیشنی وێبی مۆدێرن، خێرا و کارا دروست دەکەم.",
-        links: "بەستەرە خێراکان",
-        social: "تۆڕە کۆمەڵایەتییەکان",
-        rights: "هەموو مافەکان پارێزراون."
+        description: "گەشەپێدەری فڕۆنتێند",
+        links: "بەستەرەکان",
+        social: "سۆشیاڵ",
+        rights: "هەموو مافەکان پارێزراون"
       }
     }
   },
 
   /* =========================
-        ARABIC - Native Dev Tone
+        ARABIC
   ========================== */
   ar: {
     translation: {
@@ -280,147 +268,118 @@ const resources = {
         about: "من أنا",
         skills: "المهارات",
         projects: "المشاريع",
-        contact: "اتصل بي",
+        contact: "التواصل",
         language: "اللغة"
       },
       hero: {
         title: "مرحباً، أنا آوات حامد",
-        subtitle: "مطور واجهات أمامية وشغوف بهندسة البيانات",
-        description: "أقوم ببناء تطبيقات ويب حديثة، متجاوبة وذات أداء عالي باستخدام React وLaravel وأحدث التقنيات.",
-        hire: "التوظيف",
-        projects: "استعراض المشاريع"
+        subtitle: "مطور ويب وأنظمة",
+        description: "أقوم ببناء",
+        hire: "السيرة الذاتية",
+        projects: "عرض المشاريع"
       },
       about: {
-        title: "نبذة عني",
-        text: "خريج هندسة نظم المعلومات ولدي شغف كبير بتطوير الواجهات الأمامية، الأنظمة الخلفية وهندسة البيانات. أستمتع بكتابة كود نظيف، بناء أنظمة قابلة للتوسع (Scalable)، والتركيز على تجربة مستخدم مثالية.",
-        education: "بكالوريوس هندسة نظم المعلومات - جامعة أربيل التقنية",
+        title: "من أنا",
+        text:
+          "أنا مهندسة نظم معلومات ولدي شغف كبير بتطوير الأنظمة والمواقع التي تسهل حياة الناس اليومية.",
+        education:
+          "بكالوريوس هندسة نظم المعلومات - جامعة أربيل التقنية",
         location: "أربيل، إقليم كردستان، العراق"
       },
       experience: {
-        title: "الخبرات العملية",
+        title: "الخبرة",
         items: [
-          "تطوير الواجهات الأمامية باستخدام React.js وجافا سكربت الحديثة",
-          "تطوير الأنظمة الخلفية باستخدام PHP وإطار العمل Laravel",
-          "بناء وهندسة قواعد البيانات باستخدام MySQL",
-          "التعامل مع واجهات REST APIs وربط الخدمات الخلفية",
-          "استخدام Git وGitHub لإدارة النسخ وتطوير المشاريع الجماعية",
-          "أساسيات هندسة البيانات بما في ذلك SQL وعمليات ETL"
+          "تطوير الواجهات باستخدام React.js و JavaScript",
+          "تطوير الخلفية باستخدام PHP و Laravel",
+          "بناء قواعد البيانات باستخدام MySQL",
+          "العمل مع REST APIs",
+          "استخدام Git و GitHub"
         ]
       },
       skills: {
         title: "المهارات التقنية",
         groups: [
           {
-            title: "الواجهات الأمامية",
-            items: [
-              "React.js",
-              "JavaScript",
-              "HTML5",
-              "CSS3",
-              "Bootstrap",
-              "التصميم المتجاوب (Responsive Design)"
-            ]
+            title: "الواجهة الأمامية",
+            items: ["React.js", "JavaScript", "HTML5", "CSS3"]
           },
           {
-            title: "الأنظمة الخلفية",
-            items: [
-              "PHP",
-              "Laravel",
-              "REST API",
-              "معمارية MVC"
-            ]
+            title: "الخلفية",
+            items: ["PHP", "Laravel", "REST API"]
           },
           {
             title: "قواعد البيانات",
-            items: [
-              "MySQL",
-              "MariaDB",
-              "SQL",
-              "تصميم وهندسة قواعد البيانات"
-            ]
+            items: ["MySQL", "SQL"]
           },
           {
-            title: "هندسة البيانات",
-            items: [
-              "Python",
-              "SQL",
-              "ETL",
-              "تنظيف البيانات",
-              "تحليل البيانات"
-            ]
-          },
-          {
-            title: "أدوات التطوير",
-            items: [
-              "Git",
-              "GitHub",
-              "VS Code",
-              "Postman"
-            ]
+            title: "الأدوات",
+            items: ["Git", "GitHub", "VS Code"]
           }
         ]
       },
       services: {
         title: "الخدمات",
         list: [
-          "تطوير الواجهات الأمامية",
-          "تصميم وتطوير مواقع ويب متجاوبة",
-          "تحويل وتطبيق تصاميم UI/UX",
-          "ربط وتطوير واجهات برمجة التطبيقات (APIs)"
+          "تطوير الواجهات",
+          "تصميم المواقع",
+          "ربط API"
         ]
       },
       projects: {
-        title: "المشاريع البرمجية",
-        list: [
-          {
-            name: "لوحة تحكم إدارة المستشفى",
-            desc: "واجهة لوحة تحكم متجاوبة للمستشفيات مبنية باستخدام React لإدارة الصلاحيات وسير العمل الطبي بكفاءة."
-          },
-          {
-            name: "نظام رسول الطبي (Rasul)",
-            desc: "نظام إدارة طبي متكامل مبني باستخدام Laravel وMySQL لإدارة بيانات المرضى والأطباء والعمليات اليومية بالمستشفى."
-          },
-          {
-            name: "موقع معلومات الجامعات",
-            desc: "موقع إلكتروني مبني باستخدام Laravel يوفر دليلاً شاملاً لمعلومات الجامعات مع نظام منظم لإدارة المحتوى."
-          }
-        ]
-      },
+  title: "مشاريعي",
+  subtitle: "بناء تطبيقات حديثة باستخدام كود نظيف وتقنيات متطورة وتصميم يركز على المستخدم.",
+  github: "جيت هاب",
+  demo: "عرض المشروع",
+  list: [
+    {
+      name: "لوحة تحكم المستشفى",
+      desc: "واجهة إدارة مستشفى متجاوبة مبنية باستخدام React لإدارة المستخدمين والعمليات الطبية.",
+      technologies: ["React", "CSS", "API"],
+      github: "https://github.com/awat0810/hospitalp-management",
+      demo: "#"
+    },
+    {
+      name: "نظام رسول الطبي",
+      desc: "نظام إدارة طبية مبني باستخدام Laravel و MySQL لإدارة المرضى والأطباء وعمليات المستشفى.",
+      technologies: [ "PHP", "MySQL"],
+      github: "",
+      demo: "#"
+    },
+    {
+      name: "موقع معلومات الجامعات",
+      desc: "موقع مبني باستخدام Laravel يقدم معلومات عن الجامعات مع إدارة محتوى منظمة.",
+      technologies: ["Laravel", "MySQL"],
+      github: "https://github.com/awat0810/university-information-platform",
+      demo: "#"
+    }
+  ]
+},
       contact: {
         title: "تواصل معي",
-        description: "متاح لمشاريع وبرامج تطوير الواجهات الأمامية، الأنظمة الخلفية، وفرص العمل في مجال هندسة البيانات.",
+        description: "أنا متاحة لأي فرصة مناسبة",
         emailTitle: "البريد الإلكتروني",
-        name: "الاسم الكامل",
+        name: "الاسم",
         email: "البريد الإلكتروني",
-        message: "نص الرسالة",
-        send: "إرسال الرسالة"
+        message: "رسالتك",
+        send: "إرسال"
       },
       footer: {
-        description: "مطور واجهات أمامية أنشئ تطبيقات ويب حديثة، متجاوبة وذات واجهات سلسة للمستخدم.",
+        description: "مطورة واجهات حديثة",
         links: "روابط سريعة",
-        social: "شبكات التواصل",
-        rights: "جميع الحقوق محفوظة."
+        social: "وسائل التواصل",
+        rights: "جميع الحقوق محفوظة"
       }
     }
   }
 };
 
-i18n
-.use(initReactI18next)
-.init({
+i18n.use(initReactI18next).init({
   resources,
   lng: "en",
   fallbackLng: "en",
   interpolation: {
     escapeValue: false
   }
-});
-
-// RTL / LTR Handling
-i18n.on("languageChanged", (language) => {
-  const rtlLanguages = ["ku", "ar"];
-  document.documentElement.dir = rtlLanguages.includes(language) ? "rtl" : "ltr";
-  document.documentElement.lang = language;
 });
 
 export default i18n;

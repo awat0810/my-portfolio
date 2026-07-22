@@ -33,15 +33,15 @@ function Contact() {
           >
             <div className="info-card">
               <h3>{t("contact.emailTitle")}</h3>
-              <a href="mailto:awat.hamed@example.com">
-                awat.hamed@example.com
+              <a href="mailto:awathamyid@gmail.com">
+                awathamyid@gmail.com
               </a>
             </div>
 
             <div className="info-card">
               <h3>LinkedIn</h3>
               <a
-                href="https://linkedin.com/in/awat-hamed"
+                href="https://www.linkedin.com/in/awat-hamed-a8b01431a/"
                 target="_blank"
                 rel="noreferrer"
               >
